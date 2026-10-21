@@ -138,6 +138,13 @@ in
         "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHv4+Cmr0TOacEbIr1pex01VjJLL4Cpec3DPWFP+sxXt"
       ];
     })
+    (mkSite {
+      name = "cookie";
+      sshPubkeys = [
+        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGFRfLSeKvR3RYJWKwfF7gRTs16kdVI0aoXjyAPZltNo"
+        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIES+h7LSJ/ckcKgpz+cndpn1XAHBnMjuCCVGGVFLUE76"
+      ];
+    })
   ];
 
   services.nginx.virtualHosts = {
